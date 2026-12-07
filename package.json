@@ -33,18 +33,18 @@
   "dependencies": {
     "@sentry/nextjs": "10.78.0",
     "@supabase/ssr": "^0.12.7",
-    "@supabase/supabase-js": "^2.110.8",
+    "@supabase/supabase-js": "^2.120.0",
     "html-to-image": "1.11.13",
     "jsqr": "^1.4.0",
-    "next": "16.4.6",
-    "passkit-generator": "^3.6.0",
-    "posthog-js": "^1.430.3",
+    "next": "16.5.0",
+    "passkit-generator": "^3.7.0",
+    "posthog-js": "^1.457.6",
     "qrcode": "^1.5.4",
-    "react": "19.3.0",
-    "react-dom": "19.3.0",
-    "resend": "^6.28.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "resend": "^6.41.0",
     "server-only": "^0.0.1",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "stripe": "22.6.2",
     "tesseract.js": "^7.0.0",
     "three": "^0.187.0",
@@ -72,10 +72,10 @@
     "glob": "^14.0.6"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@tailwindcss/postcss": "^4.3.3",
-    "@testing-library/dom": "^10.4.1",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26",
     "@types/pngjs": "^6.0.5",
@@ -84,7 +84,7 @@
     "@types/react-dom": "^19",
     "@types/three": "^0.187.0",
     "eslint": "^9",
-    "eslint-config-next": "16.4.6",
+    "eslint-config-next": "16.5.0",
     "happy-dom": "^21.0.4",
     "local-ssl-proxy": "^2.0.5",
     "pngjs": "^7.0.0",
@@ -92,6 +92,6 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^5",
     "vitest": "4.1.12",
-    "wait-on": "^9.1.0"
+    "wait-on": "^9.5.1"
   }
 }
